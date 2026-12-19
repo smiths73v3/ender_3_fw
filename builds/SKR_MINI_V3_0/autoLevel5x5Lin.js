@@ -2,8 +2,8 @@ module.exports = {
     extends: "builds/{{board_dir}}/baseLin.js",
     include: "builds/features/autoLevel.js",
     meta: {
-        stable_name: "{{board_name}}-{{marlin_version}}-auto_level_5x5_lin-{{uid}}",
-        nightly_name: "{{board_name}}-{{current_date}}-auto_level_5x5_lin-{{uid}}"
+        stable_name: "{{board_name}}-{{marlin_version}}-base-lin-auto_level_5x5-{{uid}}",
+        nightly_name: "{{board_name}}-{{current_date}}-base-lin-auto_level_5x5-{{uid}}"
     },
     configuration: {
         enable: [

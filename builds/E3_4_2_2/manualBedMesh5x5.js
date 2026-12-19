@@ -2,8 +2,8 @@ module.exports = {
     extends: "builds/{{board_dir}}/base.js",
     include: "builds/features/manualBedMesh.js",
     meta: {
-        stable_name: "{{board_name}}-{{marlin_version}}-manual_mesh_5x5-{{uid}}",
-        nightly_name: "{{board_name}}-{{current_date}}-manual_mesh_5x5-{{uid}}"
+        stable_name: "{{board_name}}-{{marlin_version}}-base-manual_mesh_5x5-{{uid}}",
+        nightly_name: "{{board_name}}-{{current_date}}-base-manual_mesh_5x5-{{uid}}"
     },
     configuration: {
         enable: [
