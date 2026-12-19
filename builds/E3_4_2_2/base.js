@@ -1,5 +1,5 @@
 module.exports = {
-    extends: "builds/E3_4_2_2/default.js",
+    extends: "builds/{{board_dir}}/default.js",
     meta: {
         stable_name: "{{board_name}}-{{marlin_version}}-base-{{uid}}",
         nightly_name: "{{board_name}}-{{current_date}}-base-{{uid}}"

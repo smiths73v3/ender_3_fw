@@ -1,5 +1,5 @@
 module.exports = {
-    extends: "builds/E3_4_2_2/base.js",
+    extends: "builds/{{board_dir}}/base.js",
     include: "builds/features/linearAdvance.js",
     meta: {
         stable_name: "{{board_name}}-{{marlin_version}}-base_lin-{{uid}}",

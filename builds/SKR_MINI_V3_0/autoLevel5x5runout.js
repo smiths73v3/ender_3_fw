@@ -1,5 +1,5 @@
 module.exports = {
-    extends: "builds/SKR_MINI_V3_0/autoLevel5x5.js",
+    extends: "builds/{{board_dir}}/autoLevel5x5.js",
     include: "builds/features/runout.js",
     meta: {
         stable_name: "{{board_name}}-{{marlin_version}}-auto_level_5x5_runout-{{uid}}",

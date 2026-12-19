@@ -1,5 +1,5 @@
 module.exports = {
-    extends: "builds/SKR_MINI_V3_0/baseLin.js",
+    extends: "builds/{{board_dir}}/baseLin.js",
     include: "builds/features/manualBedMesh.js",
     meta: {
         stable_name: "{{board_name}}-{{marlin_version}}-manual_mesh_7x7_lin-{{uid}}",

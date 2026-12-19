@@ -1,5 +1,5 @@
 module.exports = {
-    extends: "builds/E3_4_2_2/baseLin.js",
+    extends: "builds/{{board_dir}}/baseLin.js",
     include: "builds/features/autoLevel.js",
     meta: {
         stable_name: "{{board_name}}-{{marlin_version}}-auto_level_7x7_lin-{{uid}}",
