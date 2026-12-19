@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'builds/SKR_MINI_V3_0**'
+      - 'builds/SKR_MINI_V3_0/**'
 
 permissions:
   contents: write
