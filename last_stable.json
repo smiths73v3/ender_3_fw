@@ -1,2 +1,122 @@
 {
+    "builds/E3_4_2_2/autoLevel5x5.js": {
+        "version": "2.1.3",
+        "md5": "b4acc03b4996227e60f4c5cf81bfeca7",
+        "assetId": 906754691
+    },
+    "builds/E3_4_2_2/autoLevel5x5Lin.js": {
+        "version": "2.1.3",
+        "md5": "8d7191c50513b7fb5cda49a456cc5cd7",
+        "assetId": 906754752
+    },
+    "builds/E3_4_2_2/autoLevel5x5runout.js": {
+        "version": "2.1.3",
+        "md5": "89ff523f745c264ce2f572bda4a4ea15",
+        "assetId": 906754810
+    },
+    "builds/E3_4_2_2/autoLevel7x7.js": {
+        "version": "2.1.3",
+        "md5": "1c1a26994e50cce6fa295952c217a887",
+        "assetId": 906754872
+    },
+    "builds/E3_4_2_2/autoLevel7x7Lin.js": {
+        "version": "2.1.3",
+        "md5": "5b68ea43d18ec64fbbe4f03358218b03",
+        "assetId": 906754924
+    },
+    "builds/E3_4_2_2/base.js": {
+        "version": "2.1.3",
+        "md5": "321ccb8cd0d4337e135259d22550b30c",
+        "assetId": 906754986
+    },
+    "builds/E3_4_2_2/baseLin.js": {
+        "version": "2.1.3",
+        "md5": "22681a960c57bb5818beb7217fe723bc",
+        "assetId": 906755049
+    },
+    "builds/E3_4_2_2/default.js": {
+        "version": "2.1.3",
+        "md5": "cc1064acf7311c8959cfa657c2522191",
+        "assetId": 906755101
+    },
+    "builds/E3_4_2_2/manualBedMesh5x5.js": {
+        "version": "2.1.3",
+        "md5": "4799bc28845b23a89587855c38b766e2",
+        "assetId": 906755171
+    },
+    "builds/E3_4_2_2/manualBedMesh5x5Lin.js": {
+        "version": "2.1.3",
+        "md5": "ba7092d950df24e37975e32e7838653c",
+        "assetId": 906755230
+    },
+    "builds/E3_4_2_2/manualBedMesh7x7.js": {
+        "version": "2.1.3",
+        "md5": "f7936b5e13c53b9809a2e49a1d9dd3a4",
+        "assetId": 906755298
+    },
+    "builds/E3_4_2_2/manualBedMesh7x7Lin.js": {
+        "version": "2.1.3",
+        "md5": "7024a7561545fdc770f8659ba1668b6d",
+        "assetId": 906755367
+    },
+    "builds/SKR_MINI_V3_0/autoLevel5x5.js": {
+        "version": "2.1.3",
+        "md5": "40c5c35725a6cd252c8f39b625c9082a",
+        "assetId": 906755424
+    },
+    "builds/SKR_MINI_V3_0/autoLevel5x5Lin.js": {
+        "version": "2.1.3",
+        "md5": "e7eda00dfed73b2be61a5ee76c913fbc",
+        "assetId": 906755500
+    },
+    "builds/SKR_MINI_V3_0/autoLevel5x5runout.js": {
+        "version": "2.1.3",
+        "md5": "d153de8f826667dc8ccb13ee93f7d798",
+        "assetId": 906755547
+    },
+    "builds/SKR_MINI_V3_0/autoLevel7x7.js": {
+        "version": "2.1.3",
+        "md5": "daa4e6f866e21f5dc37af1b686e3a384",
+        "assetId": 906755608
+    },
+    "builds/SKR_MINI_V3_0/autoLevel7x7Lin.js": {
+        "version": "2.1.3",
+        "md5": "5353fcff62e8b8fff48da20d5ff601c9",
+        "assetId": 906755679
+    },
+    "builds/SKR_MINI_V3_0/base.js": {
+        "version": "2.1.3",
+        "md5": "45ed4211259bb3c1042af8cd587864b6",
+        "assetId": 906755734
+    },
+    "builds/SKR_MINI_V3_0/baseLin.js": {
+        "version": "2.1.3",
+        "md5": "0e4995258614c95ca79d16727d1c87bf",
+        "assetId": 906755811
+    },
+    "builds/SKR_MINI_V3_0/default.js": {
+        "version": "2.1.3",
+        "md5": "c735ecd9ec49e8084a4a8bc459ffc662",
+        "assetId": 906755864
+    },
+    "builds/SKR_MINI_V3_0/manualBedMesh5x5.js": {
+        "version": "2.1.3",
+        "md5": "fdfe8ec84823115eddcfdd6a1bac52a3",
+        "assetId": 906755927
+    },
+    "builds/SKR_MINI_V3_0/manualBedMesh5x5Lin.js": {
+        "version": "2.1.3",
+        "md5": "ebe788d29564d89c44d62e5835ac6a11",
+        "assetId": 906755963
+    },
+    "builds/SKR_MINI_V3_0/manualBedMesh7x7.js": {
+        "version": "2.1.3",
+        "md5": "47907cb40d122c703be9003018536f1b",
+        "assetId": 906756033
+    },
+    "builds/SKR_MINI_V3_0/manualBedMesh7x7Lin.js": {
+        "version": "2.1.3",
+        "md5": "ed137e7b9755ca76a617133d2d1b1a4f",
+        "assetId": 906756101
+    }
 }
